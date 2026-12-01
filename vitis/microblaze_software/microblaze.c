@@ -37,7 +37,7 @@ int main(void) {
         XGpio_DiscreteWrite(&Gpio, CHANNEL2, 0x0);
         
         while (!(XGpio_DiscreteRead(&Gpio, CHANNEL1) & 1u)){
-            // Hold DONE until python raises START
+            // Hold START until python raises START
         }
 
         __asm__ volatile ("fence iorw,iorw" ::: "memory");
