@@ -31,7 +31,7 @@ import cv2
 import numpy as np
 from IPython.display import Image, display
 
-OVERLAY_DIR = "/root/jupyter_notebooks/YOLO"
+OVERLAY_DIR = "Overlays"
 
 def cleanup_device_trees():
     dvt_dir = Path("/sys/kernel/config/device-tree/overlays")

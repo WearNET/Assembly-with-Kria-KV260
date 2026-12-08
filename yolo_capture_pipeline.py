@@ -30,7 +30,7 @@ import matplotlib.pyplot as plt
 from pynq_dpu import DpuOverlay
 from pynq.lib.video import DisplayPort, VideoMode, PIXEL_RGB
 
-OVERLAY_DIR = "/root/jupyter_notebooks/YOLO"
+OVERLAY_DIR = "Overlays"
 XMODEL = "/root/jupyter_notebooks/pynq-dpu/tf_yolov3_voc.xmodel"
 
 os.environ["XLNX_VART_FIRMWARE"] = f"{OVERLAY_DIR}/kv260-camdpu.xclbin"
